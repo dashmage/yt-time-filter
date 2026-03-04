@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="YouTube time limit icon">
+  <rect x="16" y="32" width="224" height="192" rx="40" fill="#E31B1B"/>
+
+  <rect x="60" y="78" width="136" height="84" rx="22" fill="#FFFFFF"/>
+  <polygon points="118,98 118,142 152,120" fill="#E31B1B"/>
+
+  <g transform="translate(188 186)">
+    <circle r="32" fill="#FFFFFF"/>
+    <circle r="26" fill="#FFE7E5"/>
+    <path d="M0-14 L0 0 L10 6" fill="none" stroke="#E31B1B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-12" y="-40" width="24" height="12" rx="6" fill="#E31B1B"/>
+  </g>
+</svg>

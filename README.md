@@ -1,6 +1,8 @@
-# YouTube Subscriptions Time Filter (Firefox)
+# YouTube Subscriptions Time Filter
 
-Hide YouTube subscription videos that exceed a configurable duration.
+Firefox extension to hide YouTube subscription videos that exceed a configurable duration.
+
+NOTE: This extension is fully vibe-coded to scratch a personal itch without having to spend too much time.
 
 ## What it does
 - Runs on `https://www.youtube.com/feed/subscriptions*`.
