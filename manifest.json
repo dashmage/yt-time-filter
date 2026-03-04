@@ -6,7 +6,7 @@
   "permissions": ["storage"],
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/feed/subscriptions*"],
+      "matches": ["https://www.youtube.com/feed/subscriptions"],
       "js": ["content-script.js"],
       "run_at": "document_idle"
     }

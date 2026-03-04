@@ -1,5 +1,5 @@
 (() => {
-  const DEFAULT_MAX_MINUTES = 30;
+  const DEFAULT_MAX_MINUTES = 0;
   const MAX_MINUTES_LIMIT = 240;
   const ITEM_SELECTORS = [
     "ytd-grid-video-renderer",
@@ -58,6 +58,7 @@
   };
 
   const shouldHideItem = (item) => {
+    if (maxMinutes <= 0) return false;
     const durationText = findDurationText(item);
     const seconds = parseDurationToSeconds(durationText);
     if (seconds === null) return false;
@@ -94,7 +95,7 @@
 
   const clampMaxMinutes = (value) => {
     if (!Number.isFinite(value)) return DEFAULT_MAX_MINUTES;
-    return Math.min(Math.max(value, 1), MAX_MINUTES_LIMIT);
+    return Math.min(Math.max(value, 0), MAX_MINUTES_LIMIT);
   };
 
   const loadSettings = async () => {

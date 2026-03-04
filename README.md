@@ -27,7 +27,9 @@ NOTE: This extension is fully vibe-coded to scratch a personal itch without havi
 - You can also open the full options page from the extensions list.
 
 ## Options
-- Max duration (minutes): values from 1 to 240.
+- Max duration (minutes): values from 0 to 240.
+- None (0 minutes) disables filtering and shows everything.
 
 ## Notes
+- Default preset is None.
 - Filtering only applies to the subscriptions feed.

@@ -1,5 +1,5 @@
 (() => {
-  const DEFAULT_MAX_MINUTES = 30;
+  const DEFAULT_MAX_MINUTES = 0;
   const MAX_MINUTES_LIMIT = 240;
   const storage =
     typeof browser !== "undefined" ? browser.storage : chrome.storage;
@@ -10,7 +10,7 @@
   let statusTimer = null;
 
   const clampMinutes = (value) =>
-    Math.min(Math.max(value, 1), MAX_MINUTES_LIMIT);
+    Math.min(Math.max(value, 0), MAX_MINUTES_LIMIT);
 
   const showStatus = (message) => {
     status.textContent = message;
