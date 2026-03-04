@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Subscriptions Time Filter",
+  "version": "0.1.0",
+  "description": "Hide subscription videos longer than a chosen duration.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/feed/subscriptions*"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube Time Filter",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

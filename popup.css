@@ -1,0 +1,102 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f0e8;
+  --panel: #ffffff;
+  --text: #1e1e1b;
+  --muted: #6b675f;
+  --accent: #c44d3d;
+  --accent-dark: #993529;
+  --ring: rgba(196, 77, 61, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Fira Sans", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #ffffff 0%, var(--bg) 45%);
+  min-width: 280px;
+}
+
+.panel {
+  padding: 18px 18px 16px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  letter-spacing: 0.01em;
+}
+
+.subtitle {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+select {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(30, 30, 27, 0.2);
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+#status {
+  min-height: 16px;
+  margin: 10px 0 0;
+  color: var(--accent-dark);
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+#status.visible {
+  opacity: 1;
+}
+
+.helper {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}

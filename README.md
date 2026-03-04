@@ -1,0 +1,31 @@
+# YouTube Subscriptions Time Filter (Firefox)
+
+Hide YouTube subscription videos that exceed a configurable duration.
+
+## What it does
+- Runs on `https://www.youtube.com/feed/subscriptions*`.
+- Reads a max duration (minutes) from extension options.
+- Hides items whose duration badge exceeds the limit.
+- Re-applies filtering as new items load.
+
+## Files
+- `manifest.json`: MV3 manifest and extension metadata.
+- `content-script.js`: Parses durations and hides items.
+- `options.html`, `options.js`, `style.css`: Options UI.
+- `popup.html`, `popup.js`, `popup.css`: Toolbar popup UI.
+
+## Load in Firefox (temporary)
+1. Open `about:debugging#/runtime/this-firefox`.
+2. Click **Load Temporary Add-on...**.
+3. Select `manifest.json` from this folder.
+4. Open YouTube subscriptions and adjust settings in the extension options.
+
+## Usage
+- Click the extension icon to open the quick settings popup.
+- You can also open the full options page from the extensions list.
+
+## Options
+- Max duration (minutes): values from 1 to 240.
+
+## Notes
+- Filtering only applies to the subscriptions feed.
